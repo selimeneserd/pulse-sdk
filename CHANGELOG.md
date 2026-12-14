@@ -4,6 +4,8 @@
 
 The SDK requires **Node.js >=24.24.0 <25** following the [December Node.js security release](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases). The MCP peers remain 2.3.0 and 2.4.0; no API or event contract changes. Node.js must be updated separately from npm packages.
 
+The current test lock pins @hono/node-server 2.1.6, Hono 4.13.16 and cross-spawn 7.1.1; the MCP API peer versions are unchanged.
+
 **TR:** Aralık güvenlik güncellemesiyle Node.js alt sınırı **24.24.0**. MCP 2.3.0 ve 2.4.0 desteği korunur. npm kurulumu Node.js’i güncellemez.
 
 ## 0.4.1 HTTP dependency security correction · 2026-11-12

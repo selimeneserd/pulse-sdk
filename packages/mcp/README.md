@@ -5,7 +5,7 @@
 The supported MCP peer is now **2.3.0 or 2.4.0**, preserving existing 0.4.0
 memory/stdio consumers. New HTTP integrations should use MCP server/client/core
 **2.4.0** and `@modelcontextprotocol/node` **2.1.2**. This maintainer-supported
-adapter permits patched `@hono/node-server` 2.1.3+; Hono must be 4.13.11+.
+adapter permits patched `@hono/node-server` 2.1.6+; Hono must be 4.13.16+. The MCP client’s resolved cross-spawn must be 7.1.1+ on the 7.x line.
 Use a fresh lockfile/install and verify the resolved HTTP graph with `npm audit`.
 No unsupported transitive major override is required. Public Pulse APIs and wire
 contracts are unchanged; Node >=24.24.0 <25 remains required.
