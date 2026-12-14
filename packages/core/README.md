@@ -6,7 +6,7 @@ The MIT-licensed event contract and bounded dispatcher behind Pulse. Observe han
 
 **TR:** **0.4.1 · MIT · Node.js 24 ESM.** API açık bir exporter gerektirir; mevcut 0.1.0 kurulumu için önce geçiş rehberini okuyun.
 
-**Security / Güvenlik:** Node.js **24.22.3** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.22.3** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
+**Security / Güvenlik:** Node.js **24.24.0** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.24.0** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
 
 ## Install / Kurulum
 
@@ -38,7 +38,7 @@ For a real MCP client/server call, follow the repository's [local quickstart](ht
 
 ## Boundaries
 
-- Node.js 24 ESM is supported, with the patched 24.22.3 baseline tested. Native crypto and `AsyncLocalStorage` are required; browser and edge support are not claimed.
+- Node.js 24 ESM is supported, with the patched 24.24.0 baseline tested. Native crypto and `AsyncLocalStorage` are required; browser and edge support are not claimed.
 - The root entry does not load an HTTP, filesystem or OTel exporter. Choose `/memory`, `/jsonl`, `/http`, or implement `PulseExporter` yourself.
 - Missing exporter configuration disables observation and reports `missing_exporter`. `createNoopExporter()` is an explicit choice to discard events.
 - Queue bytes, event counts, retries and shutdown deadlines are bounded. Telemetry failure must not replace application results. There is no durable or exactly-once delivery guarantee.
@@ -50,7 +50,7 @@ JSON Schemas are available under `/contracts`. `/conformance` provides canonical
 
 ## Türkçe
 
-Pulse Core, açık olay sözleşmesini ve sınırlı dispatcher'ı sağlar. Üçüncü taraf runtime bağımlılığı yoktur. Node.js 24 ESM üzerinde çalışır; güvenlik tabanı 24.22.3 doğrulanmıştır. Tarayıcı veya edge desteği iddia edilmez.
+Pulse Core, açık olay sözleşmesini ve sınırlı dispatcher'ı sağlar. Üçüncü taraf runtime bağımlılığı yoktur. Node.js 24 ESM üzerinde çalışır; güvenlik tabanı 24.24.0 doğrulanmıştır. Tarayıcı veya edge desteği iddia edilmez.
 
 Yukarıdaki npm komutuyla tam 0.4.1 sürümünü kurun. Bellek örneği açıkça tanımlanmış bir test gözlemidir. Gerçek MCP çağrısı için [Türkçe başlangıç rehberini](https://github.com/selimeneserd/pulse-sdk/blob/main/README.tr.md) kullanın.
 

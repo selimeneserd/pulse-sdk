@@ -6,7 +6,7 @@ An optional MIT-licensed exporter that sends Pulse handler observations to **you
 
 **TR:** **0.4.1 · MIT · Node.js 24 ESM.** API açık bir exporter gerektirir; mevcut 0.1.0 kurulumu için önce geçiş rehberini okuyun.
 
-**Security / Güvenlik:** Node.js **24.22.3** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.22.3** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
+**Security / Güvenlik:** Node.js **24.24.0** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.24.0** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
 
 ## Install / Kurulum
 

@@ -540,7 +540,7 @@ const client=new Client({name:'retained-peer-client',version:'1'},{versionNegoti
 }
 
 try {
-  assert.equal(process.version, 'v24.22.3', 'RUN_WITH_PATCHED_NODE_BASELINE');
+  assert.equal(process.version, 'v24.24.0', 'RUN_WITH_PATCHED_NODE_BASELINE');
   report.package_manager = run('pnpm', ['--version']).trim();
   assert.equal(report.package_manager, '11.22.0', 'RUN_WITH_PINNED_PNPM');
   report.npm = run('npm', ['--version']).trim();

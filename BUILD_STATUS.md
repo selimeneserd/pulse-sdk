@@ -1,5 +1,11 @@
 # SDK 0.4.1 security correction in progress · 2026-11-12
 
+## 2026-12-14 · Node.js 24.24.0 / Aralık güvenlik tabanı
+
+Node.js 24.24.0 and pnpm 11.22.0: source build, 217 tests, contract/identity checks, and independent packed consumers on MCP 2.4.0 and retained peer 2.3.0 passed. Three aligned 0.4.1 archives were verified locally; this source record is not an npm publication receipt. The runtime must be upgraded separately.
+
+**TR:** Node 24.24.0 ile kaynak ve 217 test ile paket tüketicisi kontrolleri geçti; bu kayıt npm yayınının kanıtı değildir.
+
 Both MCP 2.3.0 and 2.4.0 peers are supported. Default HTTP verification uses
 MCP 2.4.0 and Node adapter 2.1.2. Full workspace audit now includes development
 fixtures and is zero after compatible Vitest/Vite/URI/source-map/Hono updates.
