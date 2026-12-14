@@ -8,7 +8,7 @@ memory/stdio consumers. New HTTP integrations should use MCP server/client/core
 adapter permits patched `@hono/node-server` 2.1.3+; Hono must be 4.13.11+.
 Use a fresh lockfile/install and verify the resolved HTTP graph with `npm audit`.
 No unsupported transitive major override is required. Public Pulse APIs and wire
-contracts are unchanged; Node >=24.22.3 <25 remains required.
+contracts are unchanged; Node >=24.24.0 <25 remains required.
 
 Correction to 0.4.0: Pulse's libraries did not depend on the optional Node HTTP
 adapter, and production-only audit was clean. The recommended 2.1.1 HTTP fixture
@@ -27,7 +27,7 @@ Open-source analytics for MCP tool handlers. Observe calls locally, then send th
 
 > **Version 0.4.1:** Optional, explicitly reported model token usage alongside observed MCP handler completions. No Cloud account or key is needed. Existing construction APIs remain; custom exporters must handle the new event union. Read the [migration guide](docs/migration-release.md).
 
-> **Security baseline:** Update your host Node.js to **24.22.3** (or a newer patched 24.x) and restart the application. Updating the npm package does not replace Node.js. [November 2026 security release](https://nodejs.org/en/blog/vulnerability/november-2026-security-releases).
+> **Security baseline:** Update your host Node.js to **24.24.0** (or a newer patched 24.x) and restart the application. Updating the npm package does not replace Node.js. [December 2026 security release](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases).
 
 `recordUsage()` accepts numeric usage supplied by your application after a provider response. Pulse does not inspect prompts or results, call a model, estimate tokens, or discover the host's model consumption. See the [token usage guide](docs/token-usage.md).
 
@@ -37,7 +37,7 @@ npm install --save-exact @reviseflow/pulse@0.4.1 @reviseflow/pulse-core@0.4.1 @m
 
 ## Run locally
 
-Use **Node.js 24.22.3** and **pnpm 11.22.0**. Earlier Node 24 releases are below the security baseline; the adapter targets the official MCP TypeScript SDK **2.4.0**. See the [compatibility matrix](docs/compatibility.md) for the exact evidence and limitations.
+Use **Node.js 24.24.0** and **pnpm 11.22.0**. Earlier Node 24 releases are below the security baseline; the adapter targets the official MCP TypeScript SDK **2.4.0**. See the [compatibility matrix](docs/compatibility.md) for the exact evidence and limitations.
 
 ```sh
 git clone https://github.com/selimeneserd/pulse-sdk.git

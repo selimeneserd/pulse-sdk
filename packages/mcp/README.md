@@ -8,7 +8,7 @@ memory/stdio consumers. New HTTP integrations should use MCP server/client/core
 adapter permits patched `@hono/node-server` 2.1.3+; Hono must be 4.13.11+.
 Use a fresh lockfile/install and verify the resolved HTTP graph with `npm audit`.
 No unsupported transitive major override is required. Public Pulse APIs and wire
-contracts are unchanged; Node >=24.22.3 <25 remains required.
+contracts are unchanged; Node >=24.24.0 <25 remains required.
 
 Correction to 0.4.0: Pulse's libraries did not depend on the optional Node HTTP
 adapter, and production-only audit was clean. The recommended 2.1.1 HTTP fixture
@@ -27,7 +27,7 @@ The MIT-licensed MCP adapter for Pulse. Observe tool handlers through the offici
 
 **TR:** **0.4.1 · MIT · Node.js 24 ESM.** API açık bir exporter gerektirir; mevcut 0.1.0 kurulumu için önce geçiş rehberini okuyun.
 
-**Security / Güvenlik:** Node.js **24.22.3** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.22.3** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
+**Security / Güvenlik:** Node.js **24.24.0** or a newer patched 24.x is required. Installing this package does not update Node.js; update the host runtime and restart the application. Node.js **24.24.0** veya daha yeni yamalı 24.x gerekir. Paket kurulumu Node.js’i güncellemez; sunucu runtime’ını güncelleyip uygulamayı yeniden başlatın.
 
 The MCP peer remains the tested **2.4.0**. Its separate upstream advisories
 [GHSA-jm63-cq47-j5jp](https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-jm63-cq47-j5jp),

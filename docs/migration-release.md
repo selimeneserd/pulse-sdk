@@ -1,5 +1,11 @@
 # Migration and release preparation / Geçiş ve yayın hazırlığı
 
+## 0.4.1 December Node.js security baseline · 2026-12-14
+
+The SDK requires **Node.js >=24.24.0 <25** following the [December Node.js security release](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases). The MCP peers remain 2.3.0 and 2.4.0; no API or event contract changes. Node.js must be updated separately from npm packages.
+
+**TR:** Aralık güvenlik güncellemesiyle Node.js alt sınırı **24.24.0**. MCP 2.3.0 ve 2.4.0 desteği korunur. npm kurulumu Node.js’i güncellemez.
+
 ## 0.4.1 HTTP dependency security correction · 2026-11-12
 
 The supported MCP peer is now **2.3.0 or 2.4.0**, preserving existing 0.4.0
